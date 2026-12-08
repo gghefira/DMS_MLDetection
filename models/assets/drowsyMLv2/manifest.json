@@ -1,0 +1,24 @@
+{
+  "version_name": "drowsyMLv2",
+  "status": "EXPERIMENTAL_FEATURES_NO_TRAINED_CLASSIFIER",
+  "object_detector": "MediaPipe EfficientDet-Lite0 int8 COCO",
+  "model_source": "https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/int8/latest/efficientdet_lite0.tflite",
+  "object_detector_sha256": "0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb",
+  "object_detector_bytes": 4602795,
+  "hand_detector": "MediaPipe Hands (existing dependency)",
+  "feature_schema_version": "dms-ml-feature-schema-v7-hand-phone-timeweighted",
+  "base_feature_schema_version": "dms-ml-feature-schema-v6-short-mar-ear",
+  "phone_interval_s": 0.5,
+  "phone_cache_ttl_s": 0.75,
+  "phone_score_threshold": 0.25,
+  "phone_label": "cell phone",
+  "five_classes": [
+    "NORMAL",
+    "YAWN",
+    "DROWSY",
+    "DISTRACTION_PHONE",
+    "DISTRACTION_LOOKING_AWAY"
+  ],
+  "single_label_primary_output": true,
+  "v2_model_artifact": null
+}

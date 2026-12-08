@@ -1,0 +1,9 @@
+# Match the supplied export. Use Python 3.12 (training: 3.12.11).
+# These augment the existing application's hardware/face-recognition dependencies.
+scikit-learn==1.6.1
+numpy==1.26.4
+pandas==2.2.3
+mediapipe==0.10.21
+joblib>=1.3,<2
+opencv-contrib-python==4.11.0.86
+PyYAML>=6,<7

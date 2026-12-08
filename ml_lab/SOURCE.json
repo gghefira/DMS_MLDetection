@@ -1,0 +1,26 @@
+{
+  "source_folder": "https://drive.google.com/drive/folders/1iAxx7CMwy_O2Ce0B90MVaPykGHCnJEDW",
+  "files": {
+    "storage.py": {
+      "original_sha256": "9979de34afcedc093aec8c6dca9575e34dec647bc41abe71022a1c070d587e08"
+    },
+    "features.py": {
+      "original_sha256": "af92a1ebd8d944d87873b01856d31beaad56c4e2da3dc793d3289682c97de0d6"
+    },
+    "calibration.py": {
+      "original_sha256": "6a7a1b38977378551404d0761653dcdacc794f2e60fae5166badc36b7f893fa2"
+    },
+    "v2_behavior_guard.py": {
+      "original_sha256": "e92474c7d2289db860f4e8f5f533e9297526cbea446f5958b778f7f0f5e9f013"
+    },
+    "prediction_state.py": {
+      "original_sha256": "d7ddc096a585798abd46dade69f582cb0e3a8e786b854a9bb817b42f19238ab4"
+    },
+    "v2_observation.py": {
+      "original_sha256": "3584eca6ab6cbd70e1e19007d3ebbc7c0a3343a319d2c0d576910e651f38d381"
+    }
+  },
+  "adaptations": {
+    "calibration.py": "PROJECT_ROOT points to this project root; feature math unchanged."
+  }
+}
